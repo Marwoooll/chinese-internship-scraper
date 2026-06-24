@@ -1,0 +1,23 @@
+# Web Scraping
+requests==2.31.0
+selenium==4.15.2
+beautifulsoup4==4.12.2
+lxml==4.9.3
+
+# Data Processing
+pandas==2.1.3
+numpy==1.26.2
+
+# Scheduling
+apscheduler==3.10.4
+
+# Proxy & Performance
+fake-useragent==1.4.0
+
+# Utilities
+python-dotenv==1.0.0
+loguru==0.7.2
+pydantic==2.5.0
+
+# Data Validation
+marshmallow==3.20.1
